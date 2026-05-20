@@ -1,0 +1,1 @@
+<?php echo '<form method="post">Registration Form</form>'; ?>

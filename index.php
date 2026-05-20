@@ -1,0 +1,1 @@
+<?php include('templates/header.php'); echo '<p>Welcome to Lost and Found Portal</p>'; include('templates/footer.php'); ?>
